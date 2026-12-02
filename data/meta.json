@@ -1,24 +1,24 @@
 {
-	"cacheTag": "2026-11-25-rev243",
-	"cacheDate": "2026-11-25",
+	"cacheTag": "2026-12-01-rev243",
+	"cacheDate": "2026-12-01",
 	"revision": 243,
-	"builtFrom": "2026-11-25-rev243",
-	"runelite": "1.13.8",
+	"builtFrom": "2026-12-01-rev243",
+	"runelite": "1.13.9",
 	"runeliteClient": {
-		"version": "1.13.8",
-		"client": "367f23015ca1f18ce21bb6abd89cabd0b0fe732a82e5df82ca41c303968e293d",
-		"injectedClient": "b23bad899e819bfb26a7a45ef3ea6171f251fbb1b06e15947e3b5ee0d16f945e"
+		"version": "1.13.9",
+		"client": "f551c278258489b8a3f2a8b2ba5b2a87a5af143d1f34d94e0e65436648e702f4",
+		"injectedClient": "f71d1ccce493bdf74c5c3e46eaf8001b0e79cf1701fd3199245c9a0a0921eaf3"
 	},
 	"fingerprint": {
 		"blobs": {
-			"2": "5eddbc54d91daab65e5521ed124f5cece0ea88c7",
+			"2": "71631dea1913420ae47605a0bb70947b89c3a1e3",
 			"7": "a42558fd8f1ea4d1f973c6c25fe06c43cd192564",
 			"8": "93c5f4971e454d5c50ead108dfab58c3fe5d9eb4",
 			"9": "64c0d92ec76d409003949fd36ef20cfc1e9ae5df",
-			"24": "bc4b0668d8b3812687f0c0376bd88b5912a41a42"
+			"24": "519560ab80ae3df693c5fdf07740e44022be5644"
 		},
 		"itemsCrc": 502460901,
-		"runelite": "1.13.8"
+		"runelite": "1.13.9"
 	},
 	"items": 35077,
 	"icons": 32002,

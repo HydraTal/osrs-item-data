@@ -1,8 +1,8 @@
 {
-	"cacheTag": "2026-12-09-rev243",
-	"cacheDate": "2026-12-09",
+	"cacheTag": "2026-12-16-c1-rev243",
+	"cacheDate": "2026-12-16",
 	"revision": 243,
-	"builtFrom": "2026-12-09-rev243",
+	"builtFrom": "2026-12-16-c1-rev243",
 	"runelite": "1.13.10",
 	"runeliteClient": {
 		"version": "1.13.10",
@@ -11,25 +11,25 @@
 	},
 	"fingerprint": {
 		"blobs": {
-			"2": "52103819ba650293fcf336950d0031b37b3eeeb9",
-			"7": "b226b6bfaaf94180cab089e8b87985dc2f60f79d",
-			"8": "eca378d4736b99151c9ddbf991827fa8ba25a9b1",
+			"2": "91cc6cec6cfc6c3a32900a29c7c1c1cd5e940ff0",
+			"7": "910703fd8af6e88f0be829975079932424691c7a",
+			"8": "a81b5089923b2cc8ef2fc473128c0fcbcc7015f7",
 			"9": "64c0d92ec76d409003949fd36ef20cfc1e9ae5df",
-			"24": "66eee15c0c343985a9f07bd6ea6a6a97ba37e95a"
+			"24": "e3dad2afbb47e42a5fcefd91d1e3f013c81ad076"
 		},
-		"itemsCrc": 502460901,
+		"itemsCrc": -570527225,
 		"runelite": "1.13.10"
 	},
-	"items": 35077,
-	"icons": 32002,
+	"items": 35096,
+	"icons": 32021,
 	"iconsFailed": [],
-	"equipableFromCache": 307,
+	"equipableFromCache": 326,
 	"categories": {
-		"QUEST": 819,
-		"BOOK": 1803,
+		"QUEST": 820,
+		"BOOK": 1804,
 		"LEFTOVERS": 295,
 		"UNOBTAINABLE": 30,
-		"CONSUMABLE": 351,
+		"CONSUMABLE": 352,
 		"LAMP": 65,
 		"INTERFACE": 319,
 		"POH": 836,
@@ -40,7 +40,7 @@
 	},
 	"copies": {
 		"notes": 4735,
-		"placeholders": 10147,
+		"placeholders": 10154,
 		"bought": 28
 	}
 }
